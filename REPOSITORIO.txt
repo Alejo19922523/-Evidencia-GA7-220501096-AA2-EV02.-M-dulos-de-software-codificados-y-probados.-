@@ -1,0 +1,14 @@
+Repositorio del proyecto ParkingSoft (control de versiones - Git)
+
+El proyecto ya incluye un repositorio Git local inicializado (carpeta .git)
+con el historial de commits del desarrollo del modulo.
+
+Pasos para subirlo a tu repositorio remoto (GitHub / GitLab / Bitbucket):
+
+   git remote add origin https://github.com/TU-USUARIO/parkingsoft.git
+   git branch -M main
+   git push -u origin main
+
+Reemplaza la siguiente linea con el enlace REAL una vez subido:
+
+Enlace del repositorio: https://github.com/TU-USUARIO/parkingsoft
